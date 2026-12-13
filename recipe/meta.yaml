@@ -3,7 +3,7 @@
 
 package:
   name: r-muhaz
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: eac4df7af0346749dd16604e0dc19257fa8b319738bbd0b3abb6de65f0ae2239
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
